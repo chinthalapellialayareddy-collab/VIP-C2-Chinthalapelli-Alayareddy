@@ -8,7 +8,7 @@ AuraMart
 ### 1.2 Team Members 
 | Name | Role |
 | :--- | :--- |
-| Pandiri Santosh | Full Stack Developer (Frontend, Backend, Database, Documentation) |
+| Chinthalapelli Alaya | Full Stack Developer (Frontend, Backend, Database, Documentation) |
 
 This is an individually developed project, with the sole contributor responsible for the end-to-end design, development, testing, and documentation of the application.
 
